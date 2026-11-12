@@ -1,0 +1,86 @@
+/* Reset default browser settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #22223b;
+}
+
+/* Main geometric grid */
+.quilt {
+    display: grid;
+    width: 100vw;
+    height: 100vh;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+    padding: 8px;
+}
+
+/* Square shapes */
+.square {
+    width: 100%;
+    height: 100%;
+}
+
+/* Circle shapes */
+.circle {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+/* Triangle shapes */
+.triangle {
+    width: 100%;
+    height: 100%;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+/* Colors */
+.red {
+    background-color: #e63946;
+}
+
+.orange {
+    background-color: #f4a261;
+}
+
+.yellow {
+    background-color: #e9c46a;
+}
+
+.blue {
+    background-color: #457b9d;
+}
+
+.pink {
+    background-color: #f28482;
+}
+
+.purple {
+    background-color: #9b5de5;
+}
+
+.green {
+    background-color: #52b788;
+}
+
+/* Hover effects */
+.square, .circle, .triangle {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.square:hover, .circle:hover, .triangle:hover {
+    transform: scale(0.92);
+    opacity: 0.75;
+}
+
+
