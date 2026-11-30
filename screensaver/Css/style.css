@@ -1,0 +1,52 @@
+
+/* Background */
+
+body {
+    background-color: #222244;
+    text-align: center;
+    font-family: Arial;
+    color: white;
+    padding-top: 100px;
+    transition: background-color 5s ease;
+}
+
+/* Circle */
+
+.circle {
+    width: 100px;
+    height: 100px;
+    background-color: pink;
+    border-radius: 50%;
+    margin: 100px auto;
+    transition: transform 1s ease;
+}
+
+/* Hover animation */
+
+.circle:hover {
+    animation: bounce 2s infinite;
+    transform: scale(1.2);
+}
+
+/* Click and hold changes background */
+
+body:active {
+    background-color: purple;
+}
+
+/* Continuous animation */
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-100px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
